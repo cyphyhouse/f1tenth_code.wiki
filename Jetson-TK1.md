@@ -23,3 +23,26 @@
 ### Notes 
 
 Discussion on OpenCV version specifically for Jetson TK1: [[http://www.jetsonhacks.com/2015/06/14/ros-opencv-and-opencv4tegra-on-the-nvidia-jetson-tk1/]]
+
+```sudo apt-get install bash-completion command-not-found
+sudo apt-file update &>/dev/null
+sudo update-command-not-found &>/dev/null
+exit
+
+wget https://github.com/opencv/opencv/archive/3.1.0.zip
+unzip opencv-3.1.0.zip
+mv opencv-3.1.0 ~/
+
+cd ~/opencv-3.1.0
+mkdir build
+cd build
+cmake -DWITH_CUDA=ON -DCUDA_ARCH_BIN="3.2" -DCUDA_ARCH_PTX="" -DBUILD_TESTS=OFF -DBUILD_PERF_TESTS=OFF ..
+
+make -j4
+
+sudo make install
+
+echo "# Use OpenCV and other custom-built libraries." >> ~/.bashrc
+echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib/" >> ~/.bashrc
+source ~/.bashrc
+sudo ldconfig```
