@@ -1,0 +1,11 @@
+### Jetson TK1:
+
+1. Follow directions in pamphlet for Force Recovery Mode. Download to host Linux machine (follow detailed step-by-step): https://developer.nvidia.com/linux-tegra-r215
+2. After all that, hook up the display, keyboard, mouse and boot up the OS .
+3. Enable USB 3.0: http://www.jetsonhacks.com/2014/11/08/jetson-tk1-linux-tegra-l4t-21-1-enable-usb-3-0/ 
+4. Connect ethernet*. Go to System Settings/Software & Updates and check all the repos (e.g. universe, multiverse, etc.) Install Grinch kernel: http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/
+5. Set up auto-complete for command-line: see Note 1
+6. Install CUDA (cuda-toolkit-7-0): http://elinux.org/Jetson/Installing_CUDA and just download the .deb linked to "Toolkit for L4T" (don't need to follow link/download Jetpack)
+7. Install OpenCV (public version in case we want to use SURF/SIFT in future and for updates): http://elinux.org/Jetson/Installing_OpenCV : see Note 2
+8. Install ROS Indigo: http://wiki.ros.org/indigo/Installation/UbuntuARM 
+9. Set up ROS environment: see Note 3
