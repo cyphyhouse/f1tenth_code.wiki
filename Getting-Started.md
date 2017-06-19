@@ -1,4 +1,4 @@
-# Background knowledge to review/learn:
+## Background knowledge to review/learn:
 
 1. C/C++
 2. Python
