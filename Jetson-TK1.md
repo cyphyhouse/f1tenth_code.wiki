@@ -19,3 +19,7 @@
 9. Install ROS Indigo: http://wiki.ros.org/indigo/Installation/UbuntuARM 
 
 10. Set up ROS environment: see Note 3
+
+### Notes 
+
+Discussion on OpenCV version specifically for Jetson TK1: [[http://www.jetsonhacks.com/2015/06/14/ros-opencv-and-opencv4tegra-on-the-nvidia-jetson-tk1/]]
