@@ -25,9 +25,9 @@
 
 ### While we use certain ROS packages out-of-the-box (e.g. `hector_slam`), the following are modifications made to these third-party ROS packages:
 
-hector_slam_launch/launch/tutorial.launch: set sim time in ROS (realtime=false vs bag=true), transforms (make sure names are correct as used in hector_mapping)
+`hector_slam_launch/launch/tutorial.launch`: set sim time in ROS (realtime=false vs bag=true), transforms (make sure names are correct as used in hector_mapping)
 
-hector_mapping/launch/mapping_default.launch: parameters (mainly "Frame names"; <param name="scan_topic" value="scan"/> (scan would change if lidar publishes to different name topic) ) must match previous launch file; 
+`hector_mapping/launch/mapping_default.launch`: parameters (mainly "Frame names"; <param name="scan_topic" value="scan"/> (scan would change if lidar publishes to different name topic) ) must match previous launch file; 
 can change default resolution/size of map here as well. 
 
 ### Custom ROS packages are (should be) saved in ~/catkin_ws, whereas third-party packages are default installed into {CHECK PATH}
