@@ -1,7 +1,7 @@
 ## Components
 
 1. [Jetson TK1](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1)
-2. [Razor IMU]
+2. [Razor IMU](https://github.com/cyphyhouse/f1tenth_code/wiki/Razor-IMU)
 
 
 Additional hardware notes:
