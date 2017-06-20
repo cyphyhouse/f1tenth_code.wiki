@@ -6,19 +6,19 @@
 
 3. [Enable USB 3.0](http://www.jetsonhacks.com/2014/11/08/jetson-tk1-linux-tegra-l4t-21-1-enable-usb-3-0/)
 
-4. Connect ethernet (_see Note 4_). Go to System Settings/Software & Updates and check all the repos (e.g. universe, multiverse, etc.) 
+4. Connect ethernet ([_see Note 4_](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1#note-4)). Go to System Settings/Software & Updates and check all the repos (e.g. universe, multiverse, etc.) 
 
 5. Install [Grinch kernel](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/)
 
-6. Set up auto-complete for command-line: _see Note 1_
+6. Set up auto-complete for command-line: [_see Note 1_](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1#note-1)
 
 7. [Install CUDA](http://elinux.org/Jetson/Installing_CUDA) (cuda-toolkit-7-0) and just download the .deb linked to "Toolkit for L4T" (don't need to follow link/download Jetpack)
 
-8. [Install OpenCV](http://elinux.org/Jetson/Installing_OpenCV) (public version in case we want to use SURF/SIFT in future and for updates): _see Note 2_
+8. [Install OpenCV](http://elinux.org/Jetson/Installing_OpenCV) (public version in case we want to use SURF/SIFT in future and for updates): [_see Note 2_](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1#note-2)
 
 9. [Install ROS Indigo](http://wiki.ros.org/indigo/Installation/UbuntuARM)
 
-10. Set up ROS environment: _see Note 3_
+10. Set up ROS environment: [_see Note 3_](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1#note-3)
 
 ___
 
