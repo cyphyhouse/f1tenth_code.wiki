@@ -1,5 +1,6 @@
 **3/12/17**: Record steering inputs and video from ZED camera for first iteration of neural network steering controller
-    * Record laps in CSL second floor south hallway, with 3 repetitions of 10 different scenes (where two people will be static obstacles in different positions). We will manually drive the car to perform the laps while maneuvering around the people.
+
+    Record laps in CSL second floor south hallway, with 3 repetitions of 10 different scenes (where two people will be static obstacles in different positions). We will manually drive the car to perform the laps while maneuvering around the people.
 
 1. Launch teleop app from remote machine. 
 
