@@ -1,10 +1,10 @@
-Before starting any applications, do the following -
+**Before starting any applications, do the following -**
 
 1. Connect to battery pack (and PicoStation)
 2. Turn TK1 on, make sure it's connected to the correct network, unplug peripherals.
 3. Turn on power to motors (this last step should be done very last just to be safe, like after ROS nodes are setup
 
-To SSH: `ssh ubuntu@192.168.1.1`
+**To SSH**: `ssh ubuntu@192.168.1.1`
 
 The following is a list of currently existing applications - 
 
