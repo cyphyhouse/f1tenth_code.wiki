@@ -1,5 +1,3 @@
-## Overview
-
 The F1/10 platform is a modified Traxxas Rally Racer, (a 1/10th scale formula race car capable of speeds up to 40mph). 
 
 The ground platform is equipped with the following sensors: Razor 9-DOF IMU, Hokuyo LIDAR, and ZED 3D camera. These sensors are responsible for localization, mapping, and odometry. A Jetson TK1 development board serves as the primary computational unit. 
