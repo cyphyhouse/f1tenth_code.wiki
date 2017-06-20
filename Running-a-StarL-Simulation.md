@@ -8,7 +8,7 @@
     * Your changes will only be saved locally.
 
 3. After you have checked out the project, you should see a screen like [this](https://ibb.co/b7Uxv5). Click on `Import Changes` in the dialog box at the bottom-right corner.
-    * **Do not select `Enable Auto-Imports`**
+    * **DO NOT select `Enable Auto-Imports`**
     * Eclipse seems to lack this feature, which makes importing more tedious.
 
 4. Then double click on the `newLib` button at the top-left corner to enter Project View. You can now see all your files.
