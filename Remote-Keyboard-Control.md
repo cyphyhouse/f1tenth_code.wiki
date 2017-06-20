@@ -11,7 +11,7 @@
 
 ___
 
-## Breaking down the code for the keyboard demo:
+## Breaking down the code for the keyboard application:
 
 ### Messages
 
