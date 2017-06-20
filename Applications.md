@@ -6,6 +6,8 @@
 
 **To SSH**: `ssh ubuntu@192.168.1.1`
 
+___
+
 **The following is a list of currently existing applications -**
 
 1. [Remote Keyboard Control](https://github.com/cyphyhouse/f1tenth_code/wiki/Remote-Keyboard-Control)
