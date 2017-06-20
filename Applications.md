@@ -15,5 +15,5 @@ ___
 2. [Object following for an orange sign](https://github.com/cyphyhouse/f1tenth_code/wiki/Object-Following-For-An-Orange-Sign)
 3. [LIDAR](https://github.com/cyphyhouse/f1tenth_code/wiki/LIDAR)
 4. [Data Collection](https://github.com/cyphyhouse/f1tenth_code/wiki/Data-Collection)
-5. Hector SLAM
+5. [Hector SLAM](https://github.com/cyphyhouse/f1tenth_code/wiki/Hector-SLAM)
 6. Waypoint Following
