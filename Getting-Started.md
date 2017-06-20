@@ -12,4 +12,8 @@ Runs Linux4Tegra OS, which is essentially Ubuntu 14.04) (http://elinux.org/Jetso
 ### Teensyduino
  (on a custom circuit board) -- responsible for outputting PWM signals to the low-level motor controller that came with the racecar; load its firmware using Arduino; existing Arduino library and serial ROS package used to open up ROS communication
 
-### Hokuyo
+### Hokuyo LIDAR
+
+### ZED Stereo Camera
+
+### PicoStation 
