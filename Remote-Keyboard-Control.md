@@ -9,6 +9,8 @@
 
 * _Optional_: open another terminal and run `rostopic echo /drive_pwm` to view the PWM values being sent to the teensyduino (and subsequently to the low-level motor controllers). This can be used to confirm any app is sending correct commands to the wheels, even when the motors are powered off. This testing technique should be used in initial development to ensure the car won't run itself into walls or off tables. 
 
+___
+
 ## Breaking down the code for the keyboard demo:
 
 ### Messages
@@ -38,3 +40,11 @@
     * **Forward** range: [10000,10080]
 
     * **Reverse** range: [9480,9560]
+
+### Teensy Specifics
+
+* Arduino structure consists of a setup function and main loop. Use setup to initialize stuff. Use the main loop to call the ROS node spinOnce() function (which will process the next message in the queue and call the corresponding callback function). These callback functions should be defined outside of these Arduino setup/loop blocks.
+
+* We use the Teensyduino purely to output a PWM signal. Hence the critical functions we call are analogWrite_(). These functions will set up how our PWM signal looks. 
+
+* Everytime a `drive_values` message is received, the PWM signal's duty cycle will be adjusted according the the message's values. Note the duty cycle will not change until another analogWrite(). Hence, the angle pwm signal remains at this new duty cycle until the next incoming message. However, I modified the code so that an additional timer would reset the velocity pwm signal duty cycle to the "stop" value. 
