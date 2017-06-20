@@ -24,7 +24,7 @@ ___
 
 ### Notes 
 
-**Note 1**
+#### Note 1
 ```
 sudo apt-get install bash-completion command-not-found
 sudo apt-file update &>/dev/null
@@ -52,7 +52,7 @@ sudo ldconfig
 
 While testing examples, GPU examples did not work: "cannot find -lopencv_{contrib,gpu,legacy}" SOLVE LATER
 
-**Note 2**
+#### Note 2
 
 Discussion on OpenCV version specifically for Jetson TK1: [[http://www.jetsonhacks.com/2015/06/14/ros-opencv-and-opencv4tegra-on-the-nvidia-jetson-tk1/]]
 
@@ -71,7 +71,7 @@ sudo apt-get -y install libglew1.6-dev
 sudo apt-get -y install libgtk2.0-dev
 ```
 
-**Note 3**
+#### Note 3
 ```
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
@@ -81,7 +81,7 @@ catkin_make
 source devel/setup.bash
 ```
 
-**Note 4**
+#### Note 4
 When outside of B14, you can provide internet access via shared internet in OS X (https://galem.wordpress.com/2014/10/14/configuring-the-raspberry-pi-to-share-a-macs-internet-connection/) or via Linux host machines (http://elinux.org/Jetson/Remote_Access#Not-as-easy_method:_Internet_Connection_Sharing_with_NetworkManager)
 
 
