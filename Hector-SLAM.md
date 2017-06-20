@@ -23,6 +23,8 @@
 
 `map_server`: takes map topic and save snapshots of these messages; primary use here is to be able to broadcast a saved map to other mapping algorithms.
 
+___
+
 ### While we use certain ROS packages out-of-the-box (e.g. `hector_slam`), the following are modifications made to these third-party ROS packages:
 
 `hector_slam_launch/launch/tutorial.launch`: set sim time in ROS (realtime=false vs bag=true), transforms (make sure names are correct as used in hector_mapping)
