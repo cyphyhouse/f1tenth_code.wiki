@@ -12,7 +12,7 @@ ___
 **The following is a list of currently existing applications -**
 
 1. [Remote Keyboard Control](https://github.com/cyphyhouse/f1tenth_code/wiki/Remote-Keyboard-Control)
-2. Object following for an orange sign
+2. [Object following for an orange sign](https://github.com/cyphyhouse/f1tenth_code/wiki/Object-Following-For-An-Orange-Sign)
 3. LIDAR 
 4. Data Collection
 5. Hector SLAM
