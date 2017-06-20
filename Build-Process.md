@@ -1,5 +1,7 @@
-1. Jetson TK1
-2. Razor IMU
+## Components
+
+1. [Jetson TK1](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1)
+2. [Razor IMU]
 
 
 Additional hardware notes:
