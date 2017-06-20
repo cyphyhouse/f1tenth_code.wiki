@@ -1,5 +1,3 @@
-
-***
 **Before starting any applications, do the following -**
 
 1. Connect to battery pack (and PicoStation)
