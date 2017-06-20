@@ -25,7 +25,8 @@ ___
 ### Notes 
 
 **Note 1**
-```sudo apt-get install bash-completion command-not-found
+```
+sudo apt-get install bash-completion command-not-found
 sudo apt-file update &>/dev/null
 sudo update-command-not-found &>/dev/null
 exit
@@ -46,7 +47,8 @@ sudo make install
 echo "# Use OpenCV and other custom-built libraries." >> ~/.bashrc
 echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib/" >> ~/.bashrc
 source ~/.bashrc
-sudo ldconfig```
+sudo ldconfig
+```
 
 While testing examples, GPU examples did not work: "cannot find -lopencv_{contrib,gpu,legacy}" SOLVE LATER
 
@@ -54,7 +56,8 @@ While testing examples, GPU examples did not work: "cannot find -lopencv_{contri
 
 Discussion on OpenCV version specifically for Jetson TK1: [[http://www.jetsonhacks.com/2015/06/14/ros-opencv-and-opencv4tegra-on-the-nvidia-jetson-tk1/]]
 
-```# Some general development libraries
+```
+# Some general development libraries
 sudo apt-get -y install build-essential make cmake cmake-curses-gui g++
 # libav video input/output development libraries
 sudo apt-get -y install libavformat-dev libavutil-dev libswscale-dev
@@ -65,7 +68,8 @@ sudo apt-get -y install libeigen3-dev
 # OpenGL development libraries (to allow creating graphical windows)
 sudo apt-get -y install libglew1.6-dev
 # GTK development libraries (to allow creating graphical windows)
-sudo apt-get -y install libgtk2.0-dev```
+sudo apt-get -y install libgtk2.0-dev
+```
 
 **Note 3**
 ```
