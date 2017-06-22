@@ -15,3 +15,4 @@
     * [Nicole's Notes](https://github.com/cyphyhouse/f1tenth_code/wiki/Nicole's-Notes)
     * [Tanya's Notes](https://github.com/cyphyhouse/f1tenth_code/wiki/Tanya's-Notes)
         * [Running a StarL Simulation](https://github.com/cyphyhouse/f1tenth_code/wiki/Running-a-StarL-Simulation)
+        * [Deploying StarL code on F110](https://github.com/cyphyhouse/f1tenth_code/wiki/Deploying-StarL-code-on-F1-10-platform)
