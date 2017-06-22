@@ -1,6 +1,6 @@
 1. Edit the `models` directory and add a new class called `ModelF110Car`.
 
-2. Start with one degree of freedom for the car in the java like go certain steps forward (so define step, pos, speed etc in the model, taking ideas from the other models) and have essentially one function moveForward(int steps) 
+2. Start with one degree of freedom for the car in the java like go certain steps forward (so define `step`, `pos`, `speed` etc in the model, taking ideas from the other models) and have essentially one function `moveForward(int steps)` 
 
 3. And then if that works with the rosnode and can be deployed successfully on the car
 
