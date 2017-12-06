@@ -11,6 +11,7 @@ DONE ON CAR:
     -> `rosrun week1tutorial talker.py`
 
 DONE THROUGH SSH:
+
 4) Run STARL code
     In folder "newLib":
     -> `./run.sh`
