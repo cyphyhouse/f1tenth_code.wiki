@@ -24,10 +24,17 @@ ON THE VICON SERVER MACHINE
 
 DONE THROUGH SSH:
 
-6) Run STARL code
+6) SSH into the car. 
+  a) Make sure both the car and your personal machine is connected to the same router (ViconRouter). 
+  b) Run the following to get the ip address of the car 
+    ->  `ip route get 8.8.8.8 | awk '{print $NF; exit}'`
+  c) SSH using the -X server: 
+    ->  `ssh -X ubuntu@ip_address_from_step_6b`
+
+7) Run STARL code
     In folder "newLib":
     -> `./run.sh`
 
-7) Run controller on car
+8) Run controller on car
     -> `rosrun week1tutorial waypoint.py`
 
