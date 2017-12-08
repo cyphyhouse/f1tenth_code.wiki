@@ -1,8 +1,13 @@
 How to run waypoint following on car:
 
 DONE ON CAR:
+(Before each step on the car, pull up a new terminal, and run "source ./devel/setup.bash")
+
+0) Run roscore
+    -> `roscore`
+
 1) Start up rosbridge server
-    -> `roslaunch rosbridge_server rosbridge_websocklet.launch`
+    -> `roslaunch rosbridge_server rosbridge_websocket.launch`
 
 2) Initialize serial python node
     -> `rosrun rosserial_python serial_node.py /dev/ttyACM1`
@@ -10,11 +15,19 @@ DONE ON CAR:
 3) Initialize talker
     -> `rosrun week1tutorial talker.py`
 
+4) Run the vrpn client:
+    -> `roslaunch vrpn_client_ros sample.launch server:=192.168.1.3`
+
+ON THE VICON SERVER MACHINE
+
+5) Turn on vicon, run Vicon Tracker 3.4 app, and select "f1car" in the objects section.
+
 DONE THROUGH SSH:
 
-4) Run STARL code
+6) Run STARL code
     In folder "newLib":
     -> `./run.sh`
 
-5) Run controller on car
+7) Run controller on car
     -> `rosrun week1tutorial waypoint.py`
+
