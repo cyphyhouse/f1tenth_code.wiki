@@ -22,6 +22,8 @@ NOTE: Before each step on the car, pull up a new terminal, and run:
 4) Run the vrpn client:
     -> `roslaunch vrpn_client_ros sample.launch server:=192.168.1.3`
 
+NOTE: The server's IP address might be different than `192.168.1.3`. You can check this by typing `ipconfig` on the vicon server machine's command prompt.
+
 ON THE VICON SERVER MACHINE
 
 5) Turn on vicon, run Vicon Tracker 3.4 app, and select "f1car" in the objects section.
