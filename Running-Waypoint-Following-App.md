@@ -2,7 +2,7 @@ How to run waypoint following on car:
 
 DONE ON CAR:
 
-NOTE: Before each step on the car, pull up a new terminal, and run 
+NOTE: Before each step on the car, pull up a new terminal, and run:
 
 `source ~/catkin_ws/devel/setup.bash`
 
