@@ -1,7 +1,10 @@
 How to run waypoint following on car:
 
 DONE ON CAR:
-(Before each step on the car, pull up a new terminal, and run "source ./devel/setup.bash")
+
+NOTE: Before each step on the car, pull up a new terminal, and run 
+->source ~/catkin_ws/devel/setup.bash
+
 
 0) Run roscore
     -> `roscore`
