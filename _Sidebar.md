@@ -7,6 +7,7 @@
     * [Data Collection](https://github.com/cyphyhouse/f1tenth_code/wiki/Data-Collection)
     * [Hector SLAM](https://github.com/cyphyhouse/f1tenth_code/wiki/Hector-SLAM)
     * [Waypoint Following](https://github.com/cyphyhouse/f1tenth_code/wiki/Waypoint-Following)
+    * [Waypoint Following Simulation](https://github.com/cyphyhouse/f1tenth_code/wiki/Waypoint-Following-Simulation)
     * [Position from Decawave](https://github.com/cyphyhouse/f1tenth_code/wiki/Getting-position-from-Decawave)
 * [Build Process](https://github.com/cyphyhouse/f1tenth_code/wiki/Build-Process)
     * [Jetson TK1](https://github.com/cyphyhouse/f1tenth_code/wiki/Jetson-TK1)
